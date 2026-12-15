@@ -33,7 +33,12 @@
 
 <br><br>
 
-<img src="assets/h-contact.svg" alt="05 Say hello" width="100%">
+<img src="assets/h-activity.svg" alt="05 Activity" width="100%">
+<img src="assets/contributions.svg" alt="Contribution heatmap for the last year" width="100%">
+
+<br><br>
+
+<img src="assets/h-contact.svg" alt="06 Say hello" width="100%">
 
 <a href="https://www.divyanshmehta.co.in"><img src="assets/btn-site.svg" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/divyansh-mehta-2153182a4/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
